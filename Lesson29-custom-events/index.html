@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Custom Events</title>
+
+    <style>
+        .box {
+            width: max-content;
+            height: 20px;
+            background-color: cadetblue;
+            padding: 6px;
+            margin-top: 10px;
+            /* margin: 10px 0; */
+        }
+
+        .h-1000 {
+            height: 1000px;
+        }   
+    </style>
+
+    <!-- <script src="./customEvents.js" async></script> -->
+
+    <!-- Lưu ý thứ tự nhúng file js khi load trang web ở đây -->
+    <!-- Dùng defer để giữ nguyên thứ tự các thử script và chạy sau khi HTML parse xong -->
+    <!-- Sau này mình sẽ hướng dẫn các bạn ở phần nâng cao hơn (cuối bộ JS Master này) cách tạo Event Bus để không bị lệ
+    thuộc thứ tự file JS khi load trang web -->
+     <script defer src="./nested-folder-1/nested-folder-1-1/nested-folder-1-1-1/nested-folder-1-1-1-1/listenEvents.js" ></script>
+     <script src="./customEvents.js" ></script>
+</head>
+<body>
+    <div class="box">TrungquanDev- A developer</div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="./trungquandev.js" async></script>
+</head>
+<body>
+    <p id="demo-text">Trung Quan dev</p>
+    <script>
+        const updateTextStyles= () => {
+            document.getElementById('demo-text').style.color = 'white';
+            document.getElementById('demo-text').style.background = 'black';
+            document.getElementById('demo-text').style.fontSize = '30px';
+        }
+    </script>
+
+    <button type="button" onclick="updateTextStyles()">Update text styles</button>
+
+    <script>
+        const setupLight = () => {
+            let bulbImage = './asset/lamp-off.png';
+            if (action === 'on'){
+                bulbImage = './asset/lamp-on.png';
+            }
+            document.getElementById('demo-bulb').src = bulbImage;
+        }
+    </script>
+    <img id="demo-bulb" src="./asset/lamp-on.png" alt="Trung Quan" width="200" height="200">
+    <p>
+        <button type="button" onclick="updateTextStyles()">Light on</button>
+        <button type="button" onclick="updateTextStyles()">Light off</button>
+
+    </p>
+</body>
+</html>
+
+
+
+
+
+
+
+
